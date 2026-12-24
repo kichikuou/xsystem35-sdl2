@@ -1,10 +1,12 @@
 # Changelog
 
-## Unreleased
+## 2.21.0 - 2026-12-24
 - xsystem35 can now be built with SDL3 and SDL3_mixer. SDL2 is still the
   default except on Android. See the "Building" section of README.md.
 - Android: Migrated to SDL3.
-- Windows: The 32-bit version is no longer provided.
+- Windows: Official binary now uses SDL3. 32-bit build is no longer provided.
+- The `ZZ 2` command now returns the current platform name. (#82)
+- Fixed missing equipment gauges in Rance 5D. (#83)
 
 ## 2.20.0 - 2026-09-11
 - Improved font rendering to more closely match the original engine. On
